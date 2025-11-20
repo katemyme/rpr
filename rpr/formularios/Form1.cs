@@ -27,6 +27,10 @@ namespace rpr
             new frmpintura().ShowDialog();
 
         }
+        private void calculadoraToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new frmcalculadora().ShowDialog();
+        }
 
         private void Form1_Load(object sender, EventArgs e)
         {
